@@ -1,22 +1,25 @@
-# Botium Toys Audit Report
+# Internal Security Audit: Botium Toys
 
-## Scope & Goals
-Assess existing assets, controls, and regulatory alignment across Botium Toys' single physical site (office, storefront, warehouse) and growing online operations[cite: 1].
+> Simulated GRC audit based on a fictional lab scenario from the Google Cybersecurity Certificate, expanded with a risk matrix and prioritized remediation roadmap.
 
-## Assets in Scope
-- On-premises and end-user equipment (desktops, laptops, phones, peripherals, cameras)[cite: 1]
-- Storefront and warehouse inventory[cite: 1]
-- Core systems (accounting, telecom, database, security, e-commerce, inventory)[cite: 1]
-- Network, storage/retention, and legacy systems requiring manual monitoring[cite: 1]
+## Scenario
+Botium Toys is a small U.S. toy business operating one combined office, storefront, and warehouse while expanding online sales in the U.S. and the EU. Its IT manager requested an internal NIST CSF-aligned audit to evaluate risks, controls, and compliance exposure around online payments and EU data handling.
 
-## Controls Summary
-- **Present:** Firewall rules, antivirus monitoring, data integrity/availability checks, physical locks, CCTV, fire detection/suppression[cite: 1, 2, 3, 4]
-- **Missing / Weak:** Least privilege, separation of duties (CEO handles daily ops and payroll), encryption, IDS, backups, DR plan, strong password policy/manager, legacy maintenance SLA[cite: 1, 2, 3, 4]
+## Overview
+- **Scope:** Full security program (equipment, internal network, systems, physical site)
+- **Risk Rating:** 8/10 (High compliance/fine risk; Medium asset-loss impact)
+- **Frameworks:** NIST CSF (Identify), PCI DSS, GDPR, SOC 1 / SOC 2
 
-## Compliance Highlights
-- **PCI DSS:** Non-compliant on access restriction, cardholder encryption, and credential management[cite: 1, 4]
-- **GDPR:** 72-hour breach notification and privacy policies exist; asset classification and data encryption are gaps[cite: 1, 5]
-- **SOC 1 / SOC 2:** Integrity/validation active; RBAC, separation of duties, and PII/SPII confidentiality need work[cite: 1, 5, 6]
+## Top Gaps
+- Unrestricted staff access to cardholder data and PII/SPII (no RBAC, least privilege, or separation of duties)
+- Unencrypted credit card data in transit, processing, and storage
+- No disaster recovery plan, backups, IDS, or centralized password manager
+- Ad-hoc legacy system maintenance schedules
 
-## Recommendations
-Prioritize least privilege, separation of duties, encryption, formal asset classification, DR/backups, IDS, and scheduled legacy maintenance[cite: 1, 2, 3, 4, 6].
+## Deliverables
+- Audit report: [`report/audit-report.md`](report/audit-report.md)
+- Risk & 30/60/90-day roadmap: [`report/risk-matrix.md`](report/risk-matrix.md)
+- Controls & compliance checklist: [`evidence/controls-and-compliance.csv`](evidence/controls-and-compliance.csv)
+
+## Limitations
+Derived solely from provided lab artifacts; no live vulnerability scanning, penetration testing, or stakeholder interviews were performed.
