@@ -1,0 +1,21 @@
+category,control_or_requirement,status,notes
+Control,Least Privilege,No,All staff can access customer data
+Control,Disaster recovery plans,No,No DR plan in place
+Control,Password policies,No,Weak complexity requirements
+Control,Separation of duties,No,CEO handles daily ops and payroll
+Control,Firewall,Yes,Active rule-based traffic filtering
+Control,Intrusion detection system (IDS),No,Not deployed
+Control,Backups,No,No critical data backups
+Control,Antivirus software,Yes,Installed and routinely monitored
+Control,Legacy system maintenance,Partial,Manual monitoring lacks schedule and clear rules
+Control,Encryption,No,Credit card and sensitive data unencrypted
+Control,Password management system,No,No centralized credential tool
+Control,Locks,Yes,Office storefront and warehouse secured
+Control,CCTV surveillance,Yes,Active physical monitoring
+Control,Fire detection/prevention,Yes,Alarms and suppression functional
+PCI DSS,Restricted cardholder access,No,Unrestricted internal access
+PCI DSS,Secure card processing/storage,No,Missing encryption
+GDPR,72-hour breach notification plan,Yes,Procedure documented
+GDPR,Asset classification & encryption,No,Inventory lacks formal sensitivity labels
+SOC 1/2,Data integrity & validation,Yes,Consistency checks active
+SOC 1/2,RBAC & confidentiality,No,Role boundaries missing
